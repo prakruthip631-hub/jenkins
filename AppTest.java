@@ -13,6 +13,7 @@ public class AppTest {
     }
 else{
     throw new RuntimeException("test failed");
-}}
+}
+    }
 }
 
