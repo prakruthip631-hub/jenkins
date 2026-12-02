@@ -10,8 +10,7 @@ public class AppTest {
         if(sum==30){
             System.out.println("test passed");
             
-    }
-else{
+    }else{
     throw new RuntimeException("test failed");
 }
     }
